@@ -1,0 +1,61 @@
+{
+  "short": [
+    {
+      "title": "Reel 01",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DgNTc0PAT7Y/"
+    },
+    {
+      "title": "Reel 02",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DdjZMhHCYBm/"
+    },
+    {
+      "title": "Reel 03",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dbs1gnOItb0/"
+    },
+    {
+      "title": "Reel 04",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dbf7ytrvYjR/"
+    },
+    {
+      "title": "Reel 05",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DeJqNxVCclg/"
+    },
+    {
+      "title": "Reel 06",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Db8VVhMCmy3/"
+    },
+    {
+      "title": "Reel 07 · Kickboxing",
+      "platform": "mp4",
+      "url": "preview-assets/media-1.mp4"
+    }
+  ],
+  "long": [
+    {
+      "title": "Film 01",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/reel/827499016965865"
+    },
+    {
+      "title": "Film 02",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/reel/3055159768161977"
+    },
+    {
+      "title": "Film 03",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/reel/2143478423195097"
+    },
+    {
+      "title": "Film 04",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=CWv9tZ7uO18"
+    }
+  ]
+}
